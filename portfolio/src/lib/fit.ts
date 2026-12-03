@@ -40,7 +40,7 @@ const CAPS: Cap[] = [
   { label: "EDA / design automation", re: /\b(eda|design automation|synthesis|timing|sta|physical design|place and route)\b/i,
     evidence: "Agentic EDA tooling (AVA) and full RTL-to-FPGA flows; hold/setup timing write-ups on the blog.", href: "/work/agentic-riscv-verification" },
   { label: "Production ML / MLOps", re: /\b(mlops|production ml|model deployment|deploy(ing)? models|inference pipeline|real-?time inference)/i,
-    evidence: "At Wipro, shipped a production classifier and cut real-time inference latency by 13.4%.", href: "/resume" },
+    evidence: "At AcmeGrade, shipped a production classifier and cut real-time inference latency by 13.4%.", href: "/resume" },
   { label: "Cloud / DevOps", re: /\b(aws|docker|kubernetes|cloud|ci\/cd|devops|linux|fastapi)\b/i,
     evidence: "AWS Certified Data Engineer – Associate; Docker, FastAPI, Linux, Git day to day.", href: "/resume" },
   { label: "Data science / analytics", re: /\b(data science|analytics|pandas|sql|statistics|tableau|forecast)/i,
