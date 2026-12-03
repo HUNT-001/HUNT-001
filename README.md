@@ -9,6 +9,8 @@
 
 <p align="center"><b>I design and verify hardware, and make ML run efficiently on it.</b></p>
 
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1600&color=93C5FD&center=true&vCenter=true&width=980&lines=RTL+design+%26+verification;SystemVerilog+%C2%B7+RISC-V+%C2%B7+FPGA+%2F+HLS;Quantization+%C2%B7+inference+%C2%B7+edge+AI+on+real+hardware;Open+to+Summer+2027+internships" alt="RTL design and verification; SystemVerilog, RISC-V, FPGA/HLS; quantization, inference, edge AI on real hardware; open to Summer 2027 internships" /></p>
+
 <p align="center"><img src="assets/terminal-boot.svg" alt="Boot Sequence" width="100%" /></p>
 
 <p align="center">
@@ -18,6 +20,13 @@ Two tracks: <b>RTL design &amp; verification</b> (SystemVerilog, RISC-V, FPGA/HL
 </p>
 
 <img src="assets/divider-waveform.svg" alt="" width="100%" />
+
+<p align="center"><img src="assets/codesign-loop.svg" alt="Co-design loop: network, quantization, mapping, RTL, measurement, and back to the model" width="100%" /></p>
+
+<p align="center">
+To build hardware for ML, I need to understand how the models behave on it. My projects follow this loop: pick a network, choose its numerics, map it onto a target, build and verify the RTL, measure, then change whichever side is the bottleneck.<br>
+<sub>Hardware is where I'm deepest; I'm building up the model side (training, quantization methods, runtimes) alongside it.</sub>
+</p>
 
 <img src="assets/banner-experience.svg" alt="Experience" width="100%" />
 
@@ -66,6 +75,17 @@ Choosing per-layer quantization configs across 2.7×10⁸ options is too slow to
 </p>
 
 **HDL / verification:** SystemVerilog, Verilog, UVM, cocotb, Verilator · **FPGA:** Vitis HLS, Vivado, Versal · **Systems / ML:** C++, Python, PyTorch, INT8/GGUF quantization
+
+<img src="assets/banner-github-stats.svg" alt="Activity" width="100%" />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-ocean.svg">
+    <img alt="Contribution snake animation" src="assets/snake.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center"><img src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph" width="100%" /></p>
 
 <img src="assets/banner-connect.svg" alt="Contact" width="100%" />
 
