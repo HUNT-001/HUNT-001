@@ -10,7 +10,7 @@ export const FACTS = `
     throughput/utilization trade-offs across Versal and Zynq.
   * Hardware Research Engineer (Jul 2025–Feb 2026): patent-pending 64x64 systolic-array binary neural
     network accelerator in SystemVerilog — 374.5 GOP/s, 92.8 GOP/s/W, 10.67x speedup; full RTL verification.
-  * AI-ML Engineering Intern, Wipro (May–Jul 2025): production spam/ham classifier (TF-IDF → Random Forest
+  * AI-ML Engineering Intern, AcmeGrade (May–Jul 2025): production spam/ham classifier (TF-IDF → Random Forest
     + logistic-regression meta-classifier); re-architected real-time inference, −13.4% latency.
 - Projects:
   * Agentic RISC-V Verification Platform (flagship): AVA, a 12-agent pipeline — semantic RTL analysis,
