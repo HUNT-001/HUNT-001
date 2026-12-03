@@ -65,7 +65,7 @@ export const EXPERIENCE: Experience[] = [
   { date: "Jul 2025 – Feb 2026", place: "Coimbatore", role: "Hardware Research Engineer", org: "BNN Systolic Accelerator · Research", mono: "BNN", vi: true,
     desc: "Designed and verified a patent-pending 64×64 systolic-array binary neural network accelerator in SystemVerilog for energy-efficient edge inference, with full RTL verification and performance analysis.",
     metric: "374.5 GOP/s · 92.8 GOP/s/W · 10.67× speedup" },
-  { date: "May – Jul 2025", place: "Bengaluru", role: "AI-ML Engineering Intern", org: "Wipro", mono: "WIP",
+  { date: "May – Jul 2025", place: "Bengaluru", role: "AI-ML Engineering Intern", org: "AcmeGrade", mono: "ACG",
     desc: "Built a production spam/ham text classifier (TF-IDF → Random Forest with a logistic-regression meta-classifier) for high-volume enterprise streams, then re-architected the real-time inference pipeline with batching and vectorized preprocessing.",
     metric: "−13.4% processing latency at scale" },
 ];
