@@ -27,12 +27,12 @@ export default function Wins() {
         <Reveal>
           <div className="sechead">
             <div className="kick">Recognition</div>
-            <h2 className="h2">Two wins, a runner-up, <span className="grad">three national finals.</span></h2>
+            <h2 className="h2">Two wins, two runner-ups, <span className="grad">three national finals.</span></h2>
           </div>
         </Reveal>
         <Reveal>
           <div className="bigstat">
-            <div><div className="n am">3</div><div className="l">podium finishes</div></div>
+            <div><div className="n am">4</div><div className="l">podium finishes</div></div>
             <div><div className="n cy">3</div><div className="l">national finals</div></div>
             <div><div className="n" style={{ color: "var(--ink)" }}>6+</div><div className="l">domains across teams</div></div>
           </div>
@@ -43,6 +43,7 @@ export default function Wins() {
               <i className="nd am" style={{ left: "60%" }} />
               <i className="nd si" style={{ left: "72%" }} />
               <i className="nd am" style={{ left: "84%" }} />
+              <i className="nd am" style={{ left: "94%" }} />
             </div>
             <span className="y">2026</span>
           </div>

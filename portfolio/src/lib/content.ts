@@ -81,6 +81,9 @@ export const WINS: Win[] = [
   { kind: "run", year: "2026", result: "Runner-up · 2nd", title: "AI Infra Summit Hackathon", org: "lablab.ai · NativelyAI",
     tech: "OpenVINO · Intel Physical AI Studio · NVIDIA",
     desc: "Delivered the second-best solution of the AI Infra Summit Hackathon." },
+  { kind: "run", year: "2026", result: "2nd Place · Global", title: "Rural Spark", org: "Schneider Electric Go Green Global Challenge 2026",
+    tech: "Solar microgrid · Rural electrification · Representing India",
+    desc: "A shared solar microgrid plan for a PVTG community in Nagarkurnool, Telangana. Placed 2nd worldwide, representing India." },
 ];
 export const FINALS: Win[] = [
   { kind: "fin", year: "2025", result: "◆ National Finalist", title: "Smart India Hackathon", org: "MoE · AICTE · MIC · Team Paradoxx6", tech: "Grand Finale · National" },
@@ -179,7 +182,7 @@ export const PROJECTS: Project[] = [
 export const FEATURED = PROJECTS.filter((p) => p.featured);
 
 export const PROFILE =
-  "Dual-degree student (B.Tech EEE, Amrita; B.S. Data Science, IIT Madras) focused on hardware-aware edge AI and RTL design/verification. Deployed INT8 vision transformers on AMD Versal (sub-100 ms) at ADRIN / ISRO and designed a 64×64 systolic-array BNN accelerator (374.5 GOP/s, 92.8 GOP/s/W). National finalist, SIH 2025; winner at IEEE GRSS and MunichTech EXPO 2026 hackathons.";
+  "Dual-degree student (B.Tech EEE, Amrita; B.S. Data Science, IIT Madras) focused on hardware-aware edge AI and RTL design/verification. Deployed INT8 vision transformers on AMD Versal (sub-100 ms) at ADRIN / ISRO and designed a 64×64 systolic-array BNN accelerator (374.5 GOP/s, 92.8 GOP/s/W). National finalist, SIH 2025; winner at IEEE GRSS and MunichTech EXPO 2026 hackathons; 2nd globally at the Schneider Electric Go Green Global Challenge 2026.";
 
 export interface Edu { degree: string; field: string; school: string; dates: string; }
 export const EDUCATION: Edu[] = [

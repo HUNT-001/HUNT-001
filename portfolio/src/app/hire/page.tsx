@@ -18,7 +18,7 @@ const FACTS = [
   ["Looking for", "AI systems · Edge AI · EDA / verification roles"],
   ["Education", "B.Tech EEE (Amrita) + B.S. Data Science (IIT Madras) · 2024 – 2028"],
   ["Based in", "India · open to remote"],
-  ["Recognition", "2 hackathon wins · 1 runner-up · 3 national finals"],
+  ["Recognition", "2 hackathon wins · 2 runner-ups · 3 national finals"],
 ];
 
 export default function Page() {

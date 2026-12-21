@@ -48,7 +48,7 @@ const CAPS: Cap[] = [
   { label: "Remote sensing / geospatial", re: /\b(remote sensing|satellite|sar|geospatial|gis|earth observation)/i,
     evidence: "GeoReach (IEEE GRSS winner): Sentinel-1 SAR flood mapping; EO inference at ISRO.", href: "/work/georeach" },
   { label: "Hackathon-speed prototyping", re: /\b(fast-paced|startup|prototype|0 to 1|zero to one|ownership)/i,
-    evidence: "Two hackathon wins, a runner-up and three national finals — cold problem to defensible build in 36 hours." },
+    evidence: "Two hackathon wins, two runner-ups and three national finals — cold problem to defensible build in 36 hours." },
 ];
 
 const GAPS: { label: string; re: RegExp }[] = [

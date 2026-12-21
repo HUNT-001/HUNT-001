@@ -23,7 +23,8 @@ export const FACTS = `
   * DriftSense: SEM-image localization via FFT + line-edge-roughness fingerprinting, 3.3x better than NCC.
   * GeoReach: Sentinel-1 SAR + OpenStreetMap flood-accessibility mapping.
 - Recognition: Winner IEEE GRSS hackathon (GeoReach); Winner MunichTech EXPO 2026 (DriftSense); Runner-up
-  (2nd) AI Infra Summit Hackathon (lablab.ai, OpenVINO/Intel/NVIDIA); National finalist SIH 2025; finalist
+  (2nd) AI Infra Summit Hackathon (lablab.ai, OpenVINO/Intel/NVIDIA); 2nd place globally, Schneider Electric
+  Go Green Global Challenge 2026, representing India (Rural Spark, solar microgrid); National finalist SIH 2025; finalist
   Analog Circuit Design Challenge (IIT Madras); finalist Mirabilis Design Hacks.
 - Skills: SystemVerilog, RTL design, UVM, cocotb, Verilator, coverage-driven verification, HLS; Vivado,
   Vitis AI/HLS, AMD Versal, Kria, Zynq UltraScale+, MATLAB HDL Coder, LTSpice; PyTorch, computer vision,
