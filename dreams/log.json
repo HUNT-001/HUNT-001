@@ -1,45 +1,5 @@
 [
   {
-    "n": 17,
-    "date": "2026-10-22",
-    "source": "deterministic",
-    "lines": [
-      "24 pushes observed across 2 repositories; dominant thread: world-model.",
-      "Rolling forward: the dynamics hold for about three steps, then imagination outruns evidence.",
-      "Most observations arrived after midnight. The model notes this without comment."
-    ],
-    "state": {
-      "date": "2026-10-22",
-      "pushes": 24,
-      "repos": [
-        "DriftSense",
-        "HUNT-001"
-      ],
-      "threads": [
-        "world-model",
-        "graph",
-        "verification"
-      ],
-      "commits": [
-        "generated",
-        "chore: update snake animation",
-        "dream 0016",
-        "generated",
-        "chore: update snake animation",
-        "dream 0015",
-        "generated",
-        "chore: update snake animation",
-        "dream 0014",
-        "generated",
-        "chore: update snake animation",
-        "dream 0013"
-      ],
-      "nocturnal": 10,
-      "median_hour": 13.5,
-      "quiet": false
-    }
-  },
-  {
     "n": 18,
     "date": "2026-10-23",
     "source": "deterministic",
@@ -2429,6 +2389,50 @@
         "dream 0061"
       ],
       "nocturnal": 20,
+      "median_hour": 21.5,
+      "quiet": false
+    }
+  },
+  {
+    "n": 61,
+    "date": "2026-12-22",
+    "source": "deterministic",
+    "lines": [
+      "41 pushes observed across 5 repositories; dominant thread: world-model.",
+      "Rolling forward: the dynamics hold for about three steps, then imagination outruns evidence.",
+      "Most observations arrived after midnight. The model notes this without comment."
+    ],
+    "state": {
+      "date": "2026-12-22",
+      "pushes": 41,
+      "repos": [
+        "ai-chip-design-platform",
+        "ava-triage-forge",
+        "agentpass",
+        "HeatSync",
+        "GridSetu"
+      ],
+      "threads": [
+        "world-model",
+        "silicon",
+        "rl",
+        "edge"
+      ],
+      "commits": [
+        "generated",
+        "Add Schneider Electric Go Green 2026 2nd place to recognition",
+        "chore: update snake animation",
+        "dream 0061",
+        "generated",
+        "chore: update snake animation",
+        "dream 0061",
+        "generated",
+        "chore: update snake animation",
+        "dream 0061",
+        "generated",
+        "chore: update snake animation"
+      ],
+      "nocturnal": 22,
       "median_hour": 21.5,
       "quiet": false
     }
